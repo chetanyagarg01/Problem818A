@@ -1,7 +1,6 @@
-import math
+
 n, k = map(int, input().split())
-m = math.floor(n/2)
-d = math.floor(m/(k+1))
+d = (n//2)//(k+1) 
 c = k*d
-l = n - m
+l = n - c - d 
 print(d, c, l)
